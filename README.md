@@ -24,15 +24,6 @@ I'm a Mobile Software Engineer passionate about designing scalable, maintainable
 
 My primary focus is applying software engineering principles to mobile development through clean architecture, reusable code, and modern development practices.
 
----
-
-## GitHub Statistics
-
-
-<div align="center">
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdobakr5&theme=github_dark"/>
-
 </div>
 
 ---
