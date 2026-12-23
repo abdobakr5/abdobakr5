@@ -55,7 +55,7 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[SkillPilot](https://github.com/abdobakr5/SkillPilot)** | Flutter, Dart | Developer career companion to bridge skill gaps, sync GitHub repos, extract CV skills, and follow structured roadmaps. |
+| **[SkillPilot](https://github.com/abdobakr5/SkillPilot)** | Flutter, Dart | Developer career companion with CV skill extraction, GitHub sync, skill-gap roadmaps, and job recommendations with matching. |
 | **[PentaPark](https://github.com/abdobakr5/PentaPark)** | Flutter, Supabase, MQTT, ESP32 | Real-time IoT smart garage system for remote monitoring, automation, and live sensor visualization. |
 | **[PyroSync](https://github.com/abdobakr5/PyroSync)** | Python, FastAPI, LightGBM, Three.js | NASA Space Apps 2026 platform synchronizing 25+ years of NASA MODIS &amp; VIIRS active-fire records with a 3D globe. |
 | **[E-Commerce-Android](https://github.com/abdobakr5/E-Commerce-Android)** | Kotlin, Jetpack Compose, Retrofit | Native Android e-commerce app with auth, home, categories, repositories, and Contract/ViewModel architecture. |
